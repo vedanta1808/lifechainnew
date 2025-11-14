@@ -1,0 +1,41 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Environment variables
+.env
+.env.local
+.env.production
+.env.*.local
+
+# Face-api.js models (large files - optional, keep README)
+public/models/*.shard*
+public/models/*.json
+!public/models/README.txt
+!public/models/SETUP_INSTRUCTIONS.md
+
+# Backend
+backend/node_modules/
+backend/.env
+backend/logs/
